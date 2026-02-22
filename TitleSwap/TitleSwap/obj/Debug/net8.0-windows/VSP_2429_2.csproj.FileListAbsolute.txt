@@ -1,0 +1,17 @@
+C:\Users\Mugetsu\source\repos\MiniProjcets\VSP_2429_2\VSP_2429_2\bin\Debug\net8.0-windows\VSP_2429_2.exe
+C:\Users\Mugetsu\source\repos\MiniProjcets\VSP_2429_2\VSP_2429_2\bin\Debug\net8.0-windows\VSP_2429_2.deps.json
+C:\Users\Mugetsu\source\repos\MiniProjcets\VSP_2429_2\VSP_2429_2\bin\Debug\net8.0-windows\VSP_2429_2.runtimeconfig.json
+C:\Users\Mugetsu\source\repos\MiniProjcets\VSP_2429_2\VSP_2429_2\bin\Debug\net8.0-windows\VSP_2429_2.dll
+C:\Users\Mugetsu\source\repos\MiniProjcets\VSP_2429_2\VSP_2429_2\bin\Debug\net8.0-windows\VSP_2429_2.pdb
+C:\Users\Mugetsu\source\repos\MiniProjcets\VSP_2429_2\VSP_2429_2\obj\Debug\net8.0-windows\VSP_2429_2.Form1.resources
+C:\Users\Mugetsu\source\repos\MiniProjcets\VSP_2429_2\VSP_2429_2\obj\Debug\net8.0-windows\VSP_2429_2.Properties.Resources.resources
+C:\Users\Mugetsu\source\repos\MiniProjcets\VSP_2429_2\VSP_2429_2\obj\Debug\net8.0-windows\VSP_2429_2.csproj.GenerateResource.cache
+C:\Users\Mugetsu\source\repos\MiniProjcets\VSP_2429_2\VSP_2429_2\obj\Debug\net8.0-windows\VSP_2429_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mugetsu\source\repos\MiniProjcets\VSP_2429_2\VSP_2429_2\obj\Debug\net8.0-windows\VSP_2429_2.AssemblyInfoInputs.cache
+C:\Users\Mugetsu\source\repos\MiniProjcets\VSP_2429_2\VSP_2429_2\obj\Debug\net8.0-windows\VSP_2429_2.AssemblyInfo.cs
+C:\Users\Mugetsu\source\repos\MiniProjcets\VSP_2429_2\VSP_2429_2\obj\Debug\net8.0-windows\VSP_2429_2.csproj.CoreCompileInputs.cache
+C:\Users\Mugetsu\source\repos\MiniProjcets\VSP_2429_2\VSP_2429_2\obj\Debug\net8.0-windows\VSP_2429_2.dll
+C:\Users\Mugetsu\source\repos\MiniProjcets\VSP_2429_2\VSP_2429_2\obj\Debug\net8.0-windows\refint\VSP_2429_2.dll
+C:\Users\Mugetsu\source\repos\MiniProjcets\VSP_2429_2\VSP_2429_2\obj\Debug\net8.0-windows\VSP_2429_2.pdb
+C:\Users\Mugetsu\source\repos\MiniProjcets\VSP_2429_2\VSP_2429_2\obj\Debug\net8.0-windows\VSP_2429_2.genruntimeconfig.cache
+C:\Users\Mugetsu\source\repos\MiniProjcets\VSP_2429_2\VSP_2429_2\obj\Debug\net8.0-windows\ref\VSP_2429_2.dll
